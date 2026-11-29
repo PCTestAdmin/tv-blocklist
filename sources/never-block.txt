@@ -197,3 +197,9 @@ aic.lgchhomeapp.lgtvcommon.com
 ads-privacy.vidaahub.com
 bo.ads-privacy.vidaahub.com
 rsc-mntz.vidaahub.com
+
+# Samsung privacy opt-out and TCL firmware service (October 2026 device reports)
+# https://github.com/Gathin23/cleanyourtv/discussions/2223
+# https://jatinkrmalik.com/blog/i-debloated-my-tcl-google-tv-over-adb-found-samba-tvs-acr-inside-a/
+api.samsungconsent.com
+hwupgrade-o.api.leiniao.com

@@ -1,8 +1,8 @@
 # Title: TV Blocklist – Strict
 # Description: Standard plus home-screen recommendations, broadcaster HbbTV apps and telemetry of unclear purpose. Removes some features.
 # Homepage: https://github.com/PCTestAdmin/tv-blocklist
-# Version: 2026.11.26
-# Rules: 471
+# Version: 2026.11.29
+# Rules: 497
 # License: MIT (see LICENSE for upstream credits)
 
 # Cross-vendor: ACR (automatic content recognition) and TV ad networks
@@ -433,6 +433,40 @@
 0.0.0.0 aax-us-west.amazon-adsystem.com
 0.0.0.0 aax-fe.amazon-adsystem.com
 0.0.0.0 mads.amazon.com
+
+# TCL Google TV: advertising, logging and push channels
+0.0.0.0 on-hweudc-o.api.leiniao.com
+0.0.0.0 hweudc-o.api.leiniao.com
+0.0.0.0 analysis.leiniao.com
+0.0.0.0 cmp-ads.api.leiniao.com
+0.0.0.0 file-hw-ads-o.api.leiniao.com
+0.0.0.0 hwads-o.api.leiniao.com
+0.0.0.0 hwmsg-as1-azure-usa-o.api.leiniao.com
+0.0.0.0 hwmsg-as2-azure-usa-o.api.leiniao.com
+0.0.0.0 hwmsg-as3-azure-usa-o.api.leiniao.com
+0.0.0.0 hwmsg-as4-azure-usa-o.api.leiniao.com
+0.0.0.0 hwmsg-as5-azure-usa-o.api.leiniao.com
+0.0.0.0 hwmsg-as6-azure-usa-o.api.leiniao.com
+
+# Samsung TV Plus: in-stream advertising
+0.0.0.0 ads.its-newid.net
+
+# HbbTV: additional commercial broadcaster applications
+0.0.0.0 hbbtv.rtl.de
+0.0.0.0 cdn.digitaltext.rtl.de
+0.0.0.0 rtl-digitaltext.rtl-hbbtv.de
+0.0.0.0 wakadu-api.prod.rtl-hbbtv.de
+0.0.0.0 vox-digitaltext.rtl-hbbtv.de
+0.0.0.0 hbbtv.sport1.de
+0.0.0.0 hbbtv.servustv.com
+0.0.0.0 deluxemusic.hbbtv.xadspoteffects.tv
+0.0.0.0 nickelodeon-at.gbucket.at
+0.0.0.0 track.tvping.com
+
+# Connected TV: video advertising SDK endpoints
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 imasdk.googleapis.com
+0.0.0.0 static.doubleclick.net
 
 # okazakee: strict-only rules
 0.0.0.0 nbc-jite.nbcuni.com

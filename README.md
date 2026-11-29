@@ -43,7 +43,7 @@ Works with **AdGuard Home**, **Pi-hole** and any DNS blocker that reads hosts or
 
 ## Which list?
 
-| | **Standard** (~330 rules) | **Strict** (~480 rules) |
+| | **Standard** (~330 rules) | **Strict** (~510 rules) |
 |---|:---:|:---:|
 | Home-screen ads and promo banners | ✅ | ✅ |
 | ACR tracking (what you watch) | ✅ | ✅ |
@@ -94,7 +94,7 @@ Many TV blocklists block whole vendor clouds and break sign-in, the store or upd
 | **Panasonic Viera** | Usage statistics, ads | Security telemetry |
 | **Philips** (Titan OS / Net TV), **Toshiba**, **TCL** | Ads, telemetry, ACR (Samba TV) | Portal telemetry |
 | **Vizio SmartCast** | ACR (Inscape), telemetry | Widgets |
-| **TCL** | ACR (Samba TV) | – |
+| **TCL Google TV** | ACR (Samba TV) | Vendor ads, logging and push channels (experimental) |
 | **Roku** | Logs, ads, ACR | – |
 | **Amazon Fire TV** | Ads, telemetry, ACR | Device metrics, surveys |
 | **Xiaomi Mi TV** | Tracking, ad SDK | – |

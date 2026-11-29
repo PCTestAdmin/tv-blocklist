@@ -1,8 +1,8 @@
 ! Title: TV Blocklist – Allowlist
 ! Description: Optional. Unblocks domains TVs need when other, broader lists block them.
 ! Homepage: https://github.com/PCTestAdmin/tv-blocklist
-! Version: 2026.11.26
-! Rules: 248
+! Version: 2026.11.29
+! Rules: 250
 ! License: MIT (see LICENSE for upstream credits)
 
 @@||account.samsung.com^$important
@@ -32,6 +32,7 @@
 @@||api.rokutime.com^$important
 @@||api.rpay.roku.com^$important
 @@||api.samsungapps.com^$important
+@@||api.samsungconsent.com^$important
 @@||api.smartcasttv.com^$important
 @@||api.titanos.tv^$important
 @@||api.us.hismarttv.com^$important
@@ -109,6 +110,7 @@
 @@||hub-msg.vidaahub.com^$important
 @@||hub.samsungapps.com^$important
 @@||hw-tdp-o.api.leiniao.com^$important
+@@||hwupgrade-o.api.leiniao.com^$important
 @@||iap.samsungapps.com^$important
 @@||icon-launcher.hismarttv.com^$important
 @@||image.roku.com^$important

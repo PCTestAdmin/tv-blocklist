@@ -1,0 +1,6 @@
+# Connected TV: video advertising SDK endpoints
+# Evidence: https://github.com/hagezi/dns-blocklists/issues/11412
+# Reported in LG TV traffic. Shared ad SDKs may also affect browsers and other devices; use TV-only DNS groups. Ad-supported playback can fail.
+pagead2.googlesyndication.com
+imasdk.googleapis.com
+static.doubleclick.net

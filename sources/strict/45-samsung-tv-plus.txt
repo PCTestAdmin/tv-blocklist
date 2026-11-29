@@ -1,0 +1,4 @@
+# Samsung TV Plus: in-stream advertising
+# Evidence: https://github.com/Gathin23/cleanyourtv/discussions/2223
+# Observed on a 2022 Samsung Frame QA75LS03BASXNZ in October 2026. May interrupt TV Plus playback.
+ads.its-newid.net

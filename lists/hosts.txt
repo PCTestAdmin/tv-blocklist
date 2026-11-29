@@ -1,7 +1,7 @@
 # Title: TV Blocklist – Standard
 # Description: Smart-TV ads, ACR tracking and telemetry. No known side effects.
 # Homepage: https://github.com/PCTestAdmin/tv-blocklist
-# Version: 2026.11.26
+# Version: 2026.11.29
 # Rules: 320
 # License: MIT (see LICENSE for upstream credits)
 

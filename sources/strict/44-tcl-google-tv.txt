@@ -1,0 +1,15 @@
+# TCL Google TV: advertising, logging and push channels
+# Evidence: https://jatinkrmalik.com/blog/i-debloated-my-tcl-google-tv-over-adb-found-samba-tvs-acr-inside-a/
+# October 2026 TCL device/APK analysis; DNS resolution was reported by the author, but blocking was not tested. Push notifications and TCL services may be affected. Do not block firmware, app store, launcher or registration hosts.
+on-hweudc-o.api.leiniao.com
+hweudc-o.api.leiniao.com
+analysis.leiniao.com
+cmp-ads.api.leiniao.com
+file-hw-ads-o.api.leiniao.com
+hwads-o.api.leiniao.com
+hwmsg-as1-azure-usa-o.api.leiniao.com
+hwmsg-as2-azure-usa-o.api.leiniao.com
+hwmsg-as3-azure-usa-o.api.leiniao.com
+hwmsg-as4-azure-usa-o.api.leiniao.com
+hwmsg-as5-azure-usa-o.api.leiniao.com
+hwmsg-as6-azure-usa-o.api.leiniao.com

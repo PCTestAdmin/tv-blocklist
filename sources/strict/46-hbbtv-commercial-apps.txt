@@ -1,0 +1,13 @@
+# HbbTV: additional commercial broadcaster applications
+# Evidence: https://github.com/marq24/pihole-blocklist/blob/master/private-hbbtv-ger.txt
+# Community-reported red-button and digital-text endpoints. Blocking may disable those features. Consent, time and public broadcaster endpoints are not included.
+hbbtv.rtl.de
+cdn.digitaltext.rtl.de
+rtl-digitaltext.rtl-hbbtv.de
+wakadu-api.prod.rtl-hbbtv.de
+vox-digitaltext.rtl-hbbtv.de
+hbbtv.sport1.de
+hbbtv.servustv.com
+deluxemusic.hbbtv.xadspoteffects.tv
+nickelodeon-at.gbucket.at
+track.tvping.com
