@@ -1,7 +1,7 @@
 ! Title: TV Blocklist – Strict
 ! Description: Standard plus home-screen recommendations, broadcaster HbbTV apps and telemetry of unclear purpose. Removes some features.
 ! Homepage: https://github.com/PCTestAdmin/tv-blocklist
-! Version: 2026.11.29
+! Version: 2026.12.14
 ! Rules: 507
 ! License: MIT (see LICENSE for upstream credits)
 
@@ -210,6 +210,8 @@
 ||sonybivstatic-a.akamaihd.net^
 /^ad[0-9a-f]{32}\.ssm[123]\.internet\.sony\.tv$/
 ||cjpowercast.com^
+||lgads.adsmeasurement.com^
+||lg-channelplus-eu-beacons.xumo.com^
 ||rdx2.nextlgsdp.com^
 ||ibsstat.lgappstv.com^
 ||eic-gfts.lge.com^
@@ -255,8 +257,7 @@
 ||pipeaota.com^
 /^[a-z]pu\.samsungelectronics\.com$/
 ||test.samsungrm.net^
-||ter-jrnl-eu.vidaahub.com^
-||exc-jrnl-eu.vidaahub.com^
+/^(?:policy|ter|exc)-jrnl(?:-[a-z]{2})?\.vidaahub\.com$/
 ||api-logsdk.hismarttv.com^
 ||unified-ter.hismarttv.com^
 ||unified-exc.hismarttv.com^
@@ -329,7 +330,6 @@
 ||ravm.tv^
 ||acr.roku.com^
 ||roku.adsmeasurement.com^
-||admeasurement.com^
 ||roku-beacons.xumo.com^
 ||ravm-staging.data.roku.com^
 ||unagi.amazon.com^

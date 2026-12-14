@@ -17,6 +17,8 @@ cjpowercast.com
 smartclip.net
 smartclip.com
 yumenetworks.com
+lgads.adsmeasurement.com
+lg-channelplus-eu-beacons.xumo.com
 alphonso.tv
 lgtvcommon.com
 rdx2.nextlgsdp.com
@@ -84,9 +86,7 @@ game.internetat.tv
 pipeaota.com
 /^[a-z]pu\.samsungelectronics\.com$/
 test.samsungrm.net
-ter-jrnl-eu.vidaahub.com
-exc-jrnl-eu.vidaahub.com
-policy-jrnl-eu.vidaahub.com
+/^(?:policy|ter|exc)-jrnl(?:-[a-z]{2})?\.vidaahub\.com$/
 api-logsdk.hismarttv.com
 unified-ter-na.hismarttv.com
 unified-ter.hismarttv.com
@@ -169,7 +169,6 @@ adeng-identity-prod3.bdp.roku.com
 ravm.tv
 acr.roku.com
 roku.adsmeasurement.com
-admeasurement.com
 roku-beacons.xumo.com
 ravm-staging.data.roku.com
 device-metrics-us.amazon.com
@@ -187,6 +186,7 @@ config.ioam.de
 device-messaging-na.amazon.com
 devicemessaging.us-east-1.amazon.com
 mas-sdk.amazon.com
+gateway-ink.amazon.com
 ads.titanos.tv
 philips-android-promo.titanos.tv
 android-promo.titanos.tv

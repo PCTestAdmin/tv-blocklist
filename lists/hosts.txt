@@ -1,8 +1,8 @@
 # Title: TV Blocklist – Standard
 # Description: Smart-TV ads, ACR tracking and telemetry. No known side effects.
 # Homepage: https://github.com/PCTestAdmin/tv-blocklist
-# Version: 2026.11.29
-# Rules: 320
+# Version: 2026.12.14
+# Rules: 319
 # License: MIT (see LICENSE for upstream credits)
 
 # Cross-vendor: ACR (automatic content recognition) and TV ad networks
@@ -205,6 +205,8 @@
 0.0.0.0 social.biv.sony.tv
 0.0.0.0 sonybivstatic-a.akamaihd.net
 0.0.0.0 cjpowercast.com
+0.0.0.0 lgads.adsmeasurement.com
+0.0.0.0 lg-channelplus-eu-beacons.xumo.com
 0.0.0.0 rdx2.nextlgsdp.com
 0.0.0.0 ibsstat.lgappstv.com
 0.0.0.0 eic-gfts.lge.com
@@ -245,8 +247,6 @@
 0.0.0.0 samsung-beacons.xumo.com
 0.0.0.0 pipeaota.com
 0.0.0.0 test.samsungrm.net
-0.0.0.0 ter-jrnl-eu.vidaahub.com
-0.0.0.0 exc-jrnl-eu.vidaahub.com
 0.0.0.0 api-logsdk.hismarttv.com
 0.0.0.0 unified-ter.hismarttv.com
 0.0.0.0 unified-exc.hismarttv.com
@@ -319,7 +319,6 @@
 0.0.0.0 ravm.tv
 0.0.0.0 acr.roku.com
 0.0.0.0 roku.adsmeasurement.com
-0.0.0.0 admeasurement.com
 0.0.0.0 roku-beacons.xumo.com
 0.0.0.0 ravm-staging.data.roku.com
 0.0.0.0 unagi.amazon.com
