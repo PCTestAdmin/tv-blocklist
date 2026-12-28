@@ -1,8 +1,8 @@
 # Title: TV Blocklist – Standard
 # Description: Smart-TV ads, ACR tracking and telemetry. No known side effects.
 # Homepage: https://github.com/PCTestAdmin/tv-blocklist
-# Version: 2026.12.14
-# Rules: 319
+# Version: 2026.12.28
+# Rules: 324
 # License: MIT (see LICENSE for upstream credits)
 
 # Cross-vendor: ACR (automatic content recognition) and TV ad networks
@@ -355,3 +355,10 @@ redbutton.sim-technik.de
 hbbtv-extern-fe01.sim-technik.de
 logs1409.xiti.com
 android-tv-beacons.xumo.com
+
+# Samsung Ads on Tizen (including DYON Ultimax): exact DNS names
+ads.samsungads.com
+config.samsungads.com
+events.samsungads.com
+rtb-config.samsungads.com
+tvp-ads-log.samsungads.com

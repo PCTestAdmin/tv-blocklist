@@ -204,6 +204,15 @@ def outputs(version, report=False):
 
     standard = own_std + up_std
     strict = standard + own_strict + up_strict
+    # Exact-match resolvers do not inherit AdGuard's parent-domain blocks.
+    exact = parse(SOURCES / "exact-hosts.txt")
+    check_own([exact], protected)
+    parents = {r.text for _, rules in standard for r in rules if r.plain}
+    for r in exact[1]:
+        if not r.plain or r.text in existing or not any(
+                r.text.endswith("." + parent) for parent in parents):
+            sys.exit(f"{r.where}: expected a unique host under a Standard domain")
+
     variants = {
         "": ("Standard", standard,
              "Smart-TV ads, ACR tracking and telemetry. No known side effects."),
@@ -214,7 +223,8 @@ def outputs(version, report=False):
     files = {}
     for suffix, (name, sections, desc) in variants.items():
         for fmt in ("adguard", "hosts", "domains"):
-            files[f"{fmt}{suffix}.txt"] = render(sections, fmt, name, desc, version)
+            files[f"{fmt}{suffix}.txt"] = render(
+                sections if fmt == "adguard" else sections + [exact], fmt, name, desc, version)
     files["adguard-allowlist.txt"] = render_allowlist(protected, version)
     return files
 

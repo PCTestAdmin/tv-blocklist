@@ -68,7 +68,7 @@ Start with **Standard**. Switch to **Strict** if you don't want recommendations 
 
 Raw URL: `https://raw.githubusercontent.com/PCTestAdmin/tv-blocklist/main/lists/<file>`
 
-The AdGuard format has about 10 more rules than the others: wildcards (e.g. every regional `*-jrnl-*.vidaahub.com` endpoint) and regular expressions, which hosts files cannot express.
+AdGuard covers subdomains, wildcards and regular expressions. For exact-match DNS tools, hosts and domain lists also include specific Samsung Ads names from [`sources/exact-hosts.txt`](sources/exact-hosts.txt). Each must be a subdomain of a Standard rule.
 
 ### Optional: allowlist
 
@@ -89,6 +89,7 @@ Many TV blocklists block whole vendor clouds and break sign-in, the store or upd
 |---|---|---|
 | **Hisense / VIDAA** (also Smart Tech, Toshiba VIDAA) | Ads, ad reporting, monetisation, logs (all regions), A/B tests, ACR | Shopping and recommendation widgets |
 | **Samsung Tizen** | Ads, ACR, Smart Hub banners, Samsung Ads network, analytics, diagnostics reports | Data-intelligence collectors, config telemetry, TV Plus recommendations |
+| **[DYON Ultimax](https://www.dyon.eu/blank-28) (Tizen)** | Shared Samsung Ads and ACR rules where used. No model-specific DNS capture yet. | Video ad requests. Some ad-supported streams may fail. |
 | **LG webOS** | Ads, ACR (Alphonso), customer data platform, recommendations backend | Content Store recommendations, log collector |
 | **Sony Bravia** | Telemetry, measurement, ACR (Samba TV) | Config distribution |
 | **Panasonic Viera** | Usage statistics, ads | Security telemetry |

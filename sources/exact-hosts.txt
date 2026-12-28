@@ -1,0 +1,8 @@
+# Samsung Ads on Tizen (including DYON Ultimax): exact DNS names
+# https://www.netify.ai/resources/domains/samsungads.com
+# https://forums.whirlpool.net.au/archive/9nk6qzy3-4
+ads.samsungads.com
+config.samsungads.com
+events.samsungads.com
+rtb-config.samsungads.com
+tvp-ads-log.samsungads.com

@@ -1,0 +1,5 @@
+# Connected TV: Google Ad Manager video ad requests
+# https://support.google.com/admanager/answer/10678356
+# https://support.google.com/admanager/answer/1734048
+pubads.g.doubleclick.net
+securepubads.g.doubleclick.net

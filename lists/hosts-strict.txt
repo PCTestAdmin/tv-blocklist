@@ -1,8 +1,8 @@
 # Title: TV Blocklist – Strict
 # Description: Standard plus home-screen recommendations, broadcaster HbbTV apps and telemetry of unclear purpose. Removes some features.
 # Homepage: https://github.com/PCTestAdmin/tv-blocklist
-# Version: 2026.12.14
-# Rules: 496
+# Version: 2026.12.28
+# Rules: 503
 # License: MIT (see LICENSE for upstream credits)
 
 # Cross-vendor: ACR (automatic content recognition) and TV ad networks
@@ -467,6 +467,10 @@
 0.0.0.0 imasdk.googleapis.com
 0.0.0.0 static.doubleclick.net
 
+# Connected TV: Google Ad Manager video ad requests
+0.0.0.0 pubads.g.doubleclick.net
+0.0.0.0 securepubads.g.doubleclick.net
+
 # okazakee: strict-only rules
 0.0.0.0 nbc-jite.nbcuni.com
 0.0.0.0 ioam.de
@@ -556,3 +560,10 @@
 0.0.0.0 spectrum.s3.amazonaws.com
 0.0.0.0 amazon.dev
 0.0.0.0 zeasn.tv
+
+# Samsung Ads on Tizen (including DYON Ultimax): exact DNS names
+0.0.0.0 ads.samsungads.com
+0.0.0.0 config.samsungads.com
+0.0.0.0 events.samsungads.com
+0.0.0.0 rtb-config.samsungads.com
+0.0.0.0 tvp-ads-log.samsungads.com
